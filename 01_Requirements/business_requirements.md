@@ -50,11 +50,11 @@ The business needs to capture information about customer orders, including:
     - account for different product sizes where ingredient requirements vary
     - Monitor current ingredient stock
     - Define a reorder level
-    - Identity when stock falls below the reorder level
+    - Identify when stock falls below the reorder level
    
       ### 2.4 Staff
 
-      The business needs to maintain little information about its employees, including:
+      The business needs to maintain basic information about its employees, including:
 
       - First name
       - Last name
