@@ -75,10 +75,10 @@ The business needs to capture information about customer orders, including:
       - Assignment of staff members to shifts
      
 
-       The business operstes:
+       The business operates:
 
        - Monday-Saturday: 9:00 AM -8:00 PM
-       - Sunday: 12:00 PM - 6:00  PM
+       - Sunday: 12:00 PM - 6:00 PM
      
       ## 3. Business Rules
 
