@@ -6,7 +6,7 @@ The objective of this project is to design and implement a bespoke relational da
 
 The database should capture business-generated information relating to customer orders, stock control, and staff scheduling, and provide a reliable data foundation for business performance analysis and dashboard reporting.
 
-The database design should be driven by the business requirements and rules rather than beginning with directly with SQL implementation.
+The database design process begins with defining business requirements and business rules, rather than starting directly with SQL implementation.
 
 
 ## 2. Business Requirements
